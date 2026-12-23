@@ -40,6 +40,14 @@ facts checked in code · SEO / AEO / GEO · human in the loop · OpenAI image mo
 
 ## What it does
 
+![The owner's Telegram chat: two suggested topics with their search queries, the question about the owner's work, and the draft in English and Spanish with Publish, Edit and Cover](docs/telegram-approval.png)
+
+<sub>The bot of `examples/payload/` with a demo colour scheme. The topics, the question, both titles,
+the first paragraph and the cost are real, unedited output of `npm run try` and
+`npm run try -- write 1` for the demo company (Claude Sonnet 5.5 + Claude Haiku 5.5): 63 s and
+$0.15 for the topics, 110 s and $0.38 for the article in both languages; 6 pages read, 54 facts
+proven by quotes, 6 findings of the critic fixed.</sub>
+
 A company blog has to show clients that the company knows new technology before others do, and
 it has to rank in Google and in AI search. Writing such articles takes days: find the news,
 read the originals, check every number, write in two languages. The agent does that work and
@@ -314,6 +322,9 @@ examples/
   payload/                        reference integration: Payload CMS 3 + Next.js + Telegram
     README.md                     files, steps, environment, launch
     src/…                         adapters, collection, settings, routes (listed in its README)
+docs/
+  telegram-approval.png           the README picture
+  telegram-approval.html          its source page (re-shoot command inside)
 scripts/
   check-secrets.mjs               refuses keys and filled-in env files (npm run check, CI)
   screenshot.mjs                  README pictures with the installed Chrome
@@ -538,6 +549,12 @@ Practice a draft although its final version was out, talked about "the sources w
 called a realistic invented scene a grey area although the definition in its own facts covers
 it. The critic must quote at least the first two. The second case is the version that was
 published after the fixes, with its 51 facts: more than five remarks on it count as noise.
+
+First run (Claude Sonnet 5.5, two runs of each case, $0.20): on the first article the critic
+quoted the passed deadline, the draft Code of Practice and "the sources we have" in both runs
+(the grey area was not caught); on the corrected version it still made 7 and 8 remarks, so that
+case failed. A critic that finds every mistake but also flags a good text sends work back to the
+writer for nothing: this is the next thing to tune, measured by this eval.
 
 ## Cost
 

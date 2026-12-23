@@ -1,0 +1,78 @@
+<!doctype html>
+<!--
+  Source of docs/telegram-approval.png (README). Re-shoot: npm run screenshot -- docs/telegram-approval.html 1200 1000
+  The owner's Telegram chat with the bot of examples/payload/, with a demo colour scheme. The messages
+  follow examples/payload/src/ai/adapters/payload/writer/{proposal,approval}/messages.ts; the topics,
+  the question, both titles and the cost are unedited output of `npm run try` and
+  `npm run try -- write 1` for DemoCompany (claude-sonnet-5-5 + claude-haiku-5-5, 2026-12-23).
+  The preview links are not real. Rules: STRUCTURE.md, "Screenshots".
+-->
+<html lang="en"><head><meta charset="utf-8"><title>DemoCompany article agent</title>
+<style>
+:root{--bg:#dfe7ef;--bubble:#fff;--ink:#17212b;--muted:#6b7a89;--link:#2a6fb0;--btn:#c9d6e3;--sans:-apple-system,"Inter","Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box;margin:0}
+body{font-family:var(--sans);background:var(--bg);color:var(--ink);padding:28px 0}
+.chat{width:1200px;display:grid;grid-template-columns:1fr 1fr;gap:28px;padding:0 32px}
+.col{display:flex;flex-direction:column;gap:12px}
+.head{display:flex;align-items:center;gap:12px;padding:0 4px 6px;font-size:15px}
+.avatar{width:38px;height:38px;border-radius:50%;background:#3b82c4;color:#fff;display:grid;place-items:center;font-weight:600}
+.head small{display:block;color:var(--muted);font-size:13px}
+.msg{background:var(--bubble);border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:14.5px;line-height:1.45;max-width:560px;box-shadow:0 1px 1px rgba(0,0,0,.08)}
+.msg p+p{margin-top:10px}
+.msg i{color:#4a5866}
+code{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-size:13px;background:#eef2f6;padding:1px 4px;border-radius:4px}
+a{color:var(--link);text-decoration:none}
+.kb{display:grid;gap:4px;max-width:560px}
+.row{display:flex;gap:4px}
+.row span{flex:1;text-align:center;background:var(--btn);color:#17324d;border-radius:8px;padding:9px 6px;font-size:14px;font-weight:500}
+.me{align-self:flex-end;background:#e3f5d8;border-radius:14px 14px 4px 14px;padding:9px 14px;font-size:14px;color:#2f4a25}
+.note{align-self:center;font-size:12px;color:var(--muted);background:rgba(255,255,255,.55);border-radius:10px;padding:3px 10px}
+</style></head><body>
+<div class="chat">
+<div class="col">
+  <div class="head"><div class="avatar">D</div><div><b>DemoCompany articles</b><small>bot</small></div></div>
+  <div class="msg">
+    <p>💡 <b>What should the next article be about?</b></p>
+    <p><b>1. Is my business cited in AI Overviews? Why one check misleads</b><br>A single check of whether your business appears in Google AI answers is unreliable, because citations drop and return within days. The article shows how to measure presence over several weeks and what to read from the result.<br>🔎 <code>is my business cited in AI Overviews</code><br><i>A November study reported that about half of AI Overview citations and 60% in AI Mode disappeared within two days.</i></p>
+    <p><b>2. An AI agent with its own email address: what a small team can test</b><br>Agents that have their own inbox and role, with a named human owner and approval before sensitive actions, are becoming available. The article explains which tasks a small team can give such an agent, and what to set up first.<br>🔎 <code>AI agent with its own email address for small business</code><br><i>Google started a phased rollout of its Gemini agent on 9 December and OpenAI's dots reached European users on 14 December, with email available from 15 December.</i></p>
+  </div>
+  <div class="kb">
+    <div class="row"><span>1</span><span>2</span></div>
+    <div class="row"><span>🔄 Other topics</span></div>
+    <div class="row"><span>✏️ My own subject</span></div>
+    <div class="row"><span>Not this time</span></div>
+  </div>
+  <div class="me">1</div>
+  <div class="msg">
+    <p>✍️ <b>Is my business cited in AI Overviews? Why one check misleads</b></p>
+    <p>When you checked a client's presence in AI answers, how much did the result change between two checks?</p>
+    <p>Answer in one message, in any language. The article will claim only what you write here.</p>
+  </div>
+  <div class="kb">
+    <div class="row"><span>⏭ Write without my experience</span></div>
+    <div class="row"><span>← Back to the topics</span></div>
+  </div>
+</div>
+<div class="col">
+  <div class="head" style="visibility:hidden"><div class="avatar">D</div><div><b>.</b><small>.</small></div></div>
+  <div class="me">⏭ Write without my experience</div>
+  <div class="msg"><p>⏳ Writing: sources, facts, then both languages. About five minutes.</p></div>
+  <div class="note">6 pages read · 54 facts proven by quotes · 6 findings of the critic fixed</div>
+  <div class="msg">
+    <p>📝 <b>The draft is ready</b></p>
+    <p><b>Is my business cited in AI Overviews? Why one check misleads</b><br>¿Mi negocio sale en las AI Overviews de Google? Una vez no basta</p>
+    <p><a>Read in English</a> · <a>Leer en español</a><br>The links work for 7 days.</p>
+    <p>🖼 No cover yet: press “Cover” to add one<br>Cost so far: $0.53</p>
+  </div>
+  <div class="kb">
+    <div class="row"><span>✅ Publish</span><span>✏️ Edit</span></div>
+    <div class="row"><span>🖼 Cover</span></div>
+  </div>
+  <div class="msg" style="margin-top:14px">
+    <p><b>Is my business cited in AI Overviews? Why one check misleads</b></p>
+    <p><b>A single check of whether your business is cited in AI Overviews is unreliable: for each question that matters to you, count on how many of the last seven days your page was cited, and repeat this for several weeks.</b> A citation missing today often returns by itself. A citation seen today may be gone tomorrow.</p>
+    <p><i>The first paragraph of the English draft, as the preview link shows it.</i></p>
+  </div>
+</div>
+</div>
+</body></html>
