@@ -159,6 +159,13 @@ owner's answer and how many hours before publishing (0 is allowed for both).
   turning the autopilot off in the settings cancels every waiting publish.
 - A `/topics` command is never on autopilot. About $1 an article with a generated cover.
 
+Everything the owner controls is in one group of the Payload settings, no code involved:
+
+![Settings → AI → Article agent in the Payload admin: the schedule, the autopilot with its cover and two waits, the model, the monthly limit, the language of the explanations, the readers, the directions and the subjects to avoid](docs/payload-settings.png)
+
+<sub>Drawn after `examples/payload/src/globals/writerSettings.ts` (labels, descriptions, defaults)
+with the demo company's readers, directions and subjects to avoid; the autopilot is on.</sub>
+
 ## Found by search engines and AI assistants (SEO, AEO, GEO)
 
 One of the agent's main features: every article is written to be found in Google (SEO), to be
@@ -325,8 +332,10 @@ examples/
     README.md                     files, steps, environment, launch
     src/…                         adapters, collection, settings, routes (listed in its README)
 docs/
-  telegram-approval.png           the README picture
+  telegram-approval.png           the Telegram picture at the top
   telegram-approval.html          its source page (re-shoot command inside)
+  payload-settings.png            the settings picture
+  payload-settings.html           its source page
 scripts/
   check-secrets.mjs               refuses keys and filled-in env files (npm run check, CI)
   screenshot.mjs                  README pictures with the installed Chrome
