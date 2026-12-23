@@ -22,5 +22,5 @@ First public version, as it runs on a live bilingual services website.
 - Reference integration for Payload CMS 3 + Next.js: approval in Telegram (Publish, Edit,
   Cover), schedule, spending limits, preview links, autopilot with a veto, integration tests.
 - Demo data: DemoCompany, a fictional studio in Madrid. Evals: topics (two trap cases and
-  recorded research, code checks and a judge) and the critic (a wrong first article and its
-  corrected version).
+  recorded research, code checks and a judge) and the critic (a wrong first article and the
+  same article with its mistakes fixed by hand).

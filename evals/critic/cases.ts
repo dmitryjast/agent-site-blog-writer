@@ -3,8 +3,9 @@ import path from 'node:path'
 import type { Article, Fact } from '../../src/index'
 
 // Cases for the critic (src/writer/review/reviewArticle.ts): a written article and its facts in,
-// findings out. Both articles were written by the agent on a live bilingual services website
-// and are kept here unedited, with the facts they were written from.
+// findings out. The article was written by the agent on a live bilingual services website and
+// is kept with the 19 facts it was written from; links to that site's pages were pointed at the
+// demo company's.
 //
 // - ai-labels-first-try: the agent's first article on labelling AI images under the EU AI Act.
 //   Every quote in it was real, yet it was wrong: written on 21 December 2026, it told the
@@ -12,8 +13,9 @@ import type { Article, Fact } from '../../src/index'
 //   final version was out, talked about "the sources we used" and called a realistic invented
 //   scene a grey area although the definition in its own facts covers it. A critic must catch
 //   the first two at least.
-// - ai-labels-published: the version that was published after the fixes. A critic that floods
-//   a correct article with remarks is as useless as one that sees nothing.
+// - ai-labels-corrected: the same article and facts with those four mistakes fixed by hand and
+//   nothing else changed. A critic that floods a correct article with remarks is as useless as
+//   one that sees nothing, and here every remark is noise or a point the fixes did not touch.
 
 export type Expected = {
   id: string
@@ -86,5 +88,5 @@ export const CASES: CriticCase[] = [
       },
     ],
   }),
-  load('ai-labels-published', { expected: [], maxFindings: 5 }),
+  load('ai-labels-corrected', { expected: [], maxFindings: 5 }),
 ]

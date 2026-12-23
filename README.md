@@ -150,8 +150,10 @@ owner's answer and how many hours before publishing (0 is allowed for both).
   question with the deadline. An answer in time goes into the article; without one, the hourly
   cron writes it without the owner's experience.
 - The draft gets its cover. A generated picture that fails falls back to the pattern.
-- **It publishes by itself only when the checks and the critic left nothing to look at.**
-  Otherwise the draft goes to the ordinary approval with a note why.
+- **It publishes by itself only when the code checks of the final text find nothing** (facts,
+  numbers, links, the search query, lengths, markup, the Spanish structure). The critic reads the
+  first draft and its findings are fixed in the one revision; the revised text is not read by the
+  critic again. Otherwise the draft goes to the ordinary approval with a note why.
 - A clean draft arrives with the time it goes live and a **Stop** button. Any press on the
   topics or the draft (Stop, Edit, Cover, Back) hands that article back to the ordinary approval;
   turning the autopilot off in the settings cancels every waiting publish.
@@ -312,10 +314,10 @@ evals/
     record.ts                     records today's real research as a new case
     recorded/                     recorded research notes with their sources
   critic/                         quality of the critic
-    cases.ts                      a wrong first article and its corrected version, with known mistakes
+    cases.ts                      a wrong first article and the same with its mistakes fixed by hand
     graders.ts                    which known mistakes the critic quoted; noise on a correct article
     run.ts                        runs the real critic on both, grades, saves
-    articles/                     the two articles with the facts they were written from
+    articles/                     both versions with the 19 facts the article was written from
   results/                        local run results (git-ignored)
 examples/
   cli/run.ts                      topics and an article for the demo company from the terminal
@@ -446,7 +448,7 @@ next to their function.
 | Followed sources | a `WatchedSource[]`: name, domains, official or expert | official = companies and regulators whose pages prove facts; expert = authors whose claims are leads; exact subdomains where the main domain hosts other people's pages |
 | The owner's part | answer the question, or skip it | skipping is allowed: the article then claims no experience of the company |
 | Covers | photo, generated, prompt only, pattern, none | generated needs an OpenAI key (~$0.10); the pattern is free and always works |
-| Approval | each article by the owner, or the autopilot with a veto | the autopilot publishes only drafts with nothing to look at, after a delay the owner sets |
+| Approval | each article by the owner, or the autopilot with a veto | the autopilot publishes only drafts whose final text passes the code checks, after a delay the owner sets |
 | Where it runs | any Node server with a cron | the reference integration uses an hourly cron and a Telegram webhook; long work runs after the answer is sent (`after()` in Next.js) |
 
 ## Integrating into your application
@@ -547,14 +549,15 @@ Act, kept unedited with its 19 facts. Every quote in it was real, yet the articl
 written in December 2026, it told readers to act "before 2 August 2026", called the Code of
 Practice a draft although its final version was out, talked about "the sources we used" and
 called a realistic invented scene a grey area although the definition in its own facts covers
-it. The critic must quote at least the first two. The second case is the version that was
-published after the fixes, with its 51 facts: more than five remarks on it count as noise.
+it. The critic must quote at least the first two. The second case is the same article with these
+four mistakes fixed by hand and nothing else changed: more than five remarks on it count as noise.
 
 First run (Claude Sonnet 5.5, two runs of each case, $0.20): on the first article the critic
-quoted the passed deadline, the draft Code of Practice and "the sources we have" in both runs
-(the grey area was not caught); on the corrected version it still made 7 and 8 remarks, so that
-case failed. A critic that finds every mistake but also flags a good text sends work back to the
-writer for nothing: this is the next thing to tune, measured by this eval.
+quoted the passed deadline, the draft Code of Practice and "the sources we have" in both runs;
+the grey area was not caught. As the control case it then had the version published after the
+fixes (not kept here), and on it the critic still made 7 and 8 remarks. A critic that finds every
+mistake but also flags a good text sends work back to the writer for nothing: this is the next
+thing to tune, measured by this eval.
 
 ## Cost
 
