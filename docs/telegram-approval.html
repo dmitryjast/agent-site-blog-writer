@@ -1,11 +1,12 @@
 <!doctype html>
 <!--
-  Source of docs/telegram-approval.png (README). Re-shoot: npm run screenshot -- docs/telegram-approval.html 1200 1000
+  Source of docs/telegram-approval.png (README). Re-shoot: npm run screenshot -- docs/telegram-approval.html 1200 1340
   The owner's Telegram chat with the bot of examples/payload/, with a demo colour scheme. The messages
   follow examples/payload/src/ai/adapters/payload/writer/{proposal,approval}/messages.ts; the topics,
-  the question, both titles and the cost are unedited output of `npm run try` and
+  the question, both titles and the cost of the text are unedited output of `npm run try` and
   `npm run try -- write 1` for DemoCompany (claude-sonnet-5-5 + claude-haiku-5-5, 2026-12-23).
-  The preview links are not real. Rules: STRUCTURE.md, "Screenshots".
+  The cover step follows approval/messages.ts and handleApproval.ts; its $0.10 is the price of one
+  generated picture, not a run. The preview links are not real. Rules: STRUCTURE.md, "Screenshots".
 -->
 <html lang="en"><head><meta charset="utf-8"><title>DemoCompany article agent</title>
 <style>
@@ -68,10 +69,26 @@ a{color:var(--link);text-decoration:none}
     <div class="row"><span>✅ Publish</span><span>✏️ Edit</span></div>
     <div class="row"><span>🖼 Cover</span></div>
   </div>
-  <div class="msg" style="margin-top:14px">
-    <p><b>Is my business cited in AI Overviews? Why one check misleads</b></p>
-    <p><b>A single check of whether your business is cited in AI Overviews is unreliable: for each question that matters to you, count on how many of the last seven days your page was cited, and repeat this for several weeks.</b> A citation missing today often returns by itself. A citation seen today may be gone tomorrow.</p>
-    <p><i>The first paragraph of the English draft, as the preview link shows it.</i></p>
+  <div class="me">🖼 Cover</div>
+  <div class="msg"><p>🖼 <b>Is my business cited in AI Overviews? Why one check misleads</b></p><p>What goes on top of the article?</p></div>
+  <div class="kb">
+    <div class="row"><span>📷 Send my photo</span></div>
+    <div class="row"><span>🪄 Generate an AI picture (~$0.10)</span></div>
+    <div class="row"><span>✨ Prompt for an AI picture</span></div>
+    <div class="row"><span>🎨 Draw one in the site style</span></div>
+    <div class="row"><span>🚫 No cover</span></div>
+  </div>
+  <div class="me">🪄 Generate an AI picture (~$0.10)</div>
+  <div class="msg"><p>🪄 Drawing the cover, about a minute.</p></div>
+  <div class="msg">
+    <p>📝 <b>The draft is ready</b></p>
+    <p><b>Is my business cited in AI Overviews? Why one check misleads</b><br>¿Mi negocio sale en las AI Overviews de Google? Una vez no basta</p>
+    <p><a>Read in English</a> · <a>Leer en español</a><br>The links work for 7 days.</p>
+    <p>🖼 With a cover<br>Cost so far: $0.63</p>
+  </div>
+  <div class="kb">
+    <div class="row"><span>✅ Publish</span><span>✏️ Edit</span></div>
+    <div class="row"><span>🖼 Cover</span></div>
   </div>
 </div>
 </div>

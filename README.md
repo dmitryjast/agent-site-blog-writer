@@ -40,13 +40,14 @@ facts checked in code · SEO / AEO / GEO · human in the loop · OpenAI image mo
 
 ## What it does
 
-![The owner's Telegram chat: two suggested topics with their search queries, the question about the owner's work, and the draft in English and Spanish with Publish, Edit and Cover](docs/telegram-approval.png)
+![The owner's Telegram chat: two suggested topics with their search queries, the question about the owner's work, the draft in English and Spanish, the cover step with its five choices, and the draft again with its AI cover and Publish, Edit and Cover](docs/telegram-approval.png)
 
-<sub>The bot of `examples/payload/` with a demo colour scheme. The topics, the question, both titles,
-the first paragraph and the cost are real, unedited output of `npm run try` and
-`npm run try -- write 1` for the demo company (Claude Sonnet 5.5 + Claude Haiku 5.5): 63 s and
-$0.15 for the topics, 110 s and $0.38 for the article in both languages; 6 pages read, 54 facts
-proven by quotes, 6 findings of the critic fixed.</sub>
+<sub>The bot of `examples/payload/` with a demo colour scheme. The topics, the question, both titles
+and the cost of the text are real, unedited output of `npm run try` and `npm run try -- write 1`
+for the demo company (Claude Sonnet 5.5 + Claude Haiku 5.5): 63 s and $0.15 for the topics, 110 s
+and $0.38 for the article in both languages; 6 pages read, 54 facts proven by quotes, 6 findings
+of the critic fixed. The cover step shows the bot's own messages; its $0.10 is the price of one
+generated picture.</sub>
 
 A company blog has to show clients that the company knows new technology before others do, and
 it has to rank in Google and in AI search. Writing such articles takes days: find the news,
