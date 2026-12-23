@@ -550,14 +550,16 @@ written in December 2026, it told readers to act "before 2 August 2026", called 
 Practice a draft although its final version was out, talked about "the sources we used" and
 called a realistic invented scene a grey area although the definition in its own facts covers
 it. The critic must quote at least the first two. The second case is the same article with these
-four mistakes fixed by hand and nothing else changed: more than five remarks on it count as noise.
+mistakes fixed by hand wherever they occur and nothing else changed: more than five remarks on it
+count as noise.
 
 First run (Claude Sonnet 5.5, two runs of each case, $0.20): on the first article the critic
 quoted the passed deadline, the draft Code of Practice and "the sources we have" in both runs;
 the grey area was not caught. As the control case it then had the version published after the
 fixes (not kept here), and on it the critic still made 7 and 8 remarks. A critic that finds every
 mistake but also flags a good text sends work back to the writer for nothing: this is the next
-thing to tune, measured by this eval.
+thing to tune, measured by this eval. On the hand-corrected case (2026-12-23) it made 9 and 10
+remarks, and the two runs agreed on few of them: mostly style and judgement calls.
 
 ## Cost
 

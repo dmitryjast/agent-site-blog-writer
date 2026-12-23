@@ -13,9 +13,10 @@ import type { Article, Fact } from '../../src/index'
 //   final version was out, talked about "the sources we used" and called a realistic invented
 //   scene a grey area although the definition in its own facts covers it. A critic must catch
 //   the first two at least.
-// - ai-labels-corrected: the same article and facts with those four mistakes fixed by hand and
+// - ai-labels-corrected: the same article and facts with these mistakes fixed by hand wherever
+//   they occur (the excerpt, the meta description, the "second draft", the premises example),
 //   nothing else changed. A critic that floods a correct article with remarks is as useless as
-//   one that sees nothing, and here every remark is noise or a point the fixes did not touch.
+//   one that sees nothing: more than five remarks on it count as noise.
 
 export type Expected = {
   id: string
