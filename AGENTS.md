@@ -4,7 +4,9 @@ Instructions for AI coding agents working in this repository. Humans: see [READM
 
 ## Project
 
-`agent-name` is a TypeScript library: an AI agent that <does what, for whom>. It is a library,
+`agent-site-blog-writer` is a TypeScript library: an AI agent that keeps a company blog: it
+finds new topics in the news, proves every fact with a quote, writes in English and Spanish for
+search and AI assistants, and leaves the decision to publish to the owner. It is a library,
 not a service: no HTTP server, no database, no queue. Those live in the host application
 (see `examples/`).
 
@@ -18,9 +20,11 @@ npm run build        # tsup → dist/ (ESM + .d.ts)
 npm run check:secrets  # refuses keys and filled-in env files in anything git would commit
 npm run check        # check:secrets + the three above: run before every commit
 
-npm run try -- <input>                       # one real run on the demo data — PAID, needs .env
-npm run eval:<kind>                          # evals, e.g. eval:answers — PAID, needs .env
-npm run eval:regrade -- evals/results/<file> # re-grade saved results — free
+npx vitest run src/writer/topics             # tests of one folder; -t "<words>" by test name
+npm run try                                  # research + topics for the demo company — PAID, ~$0.20
+npm run try -- write <n> ["answer"]          # an article on topic n, EN + ES — PAID, ~$0.40
+npm run eval:topics / eval:critic            # evals — PAID, needs .env
+npm run eval:topics-record                   # record today's research as a case — PAID, ~$0.10
 npm run screenshot -- docs/<name>.html <w> <h>  # README picture from its page — free
 ```
 
@@ -36,13 +40,14 @@ shared `providers/` and `net/`, one public entry `src/index.ts`, tests next to t
 ```
 src/
   index.ts            public API
-  feature/            the agent (rename to its job); one folder per stage
+  writer/             the agent; one folder per stage: research → topics → facts → article →
+                      review → translation → cover; produceArticle.ts ties the article stages
   providers/          model factory (AI SDK providers) and the pricing table
   net/                safeFetch: SSRF-safe HTTP for every URL that comes from outside
   **/__tests__/       unit tests next to the code they cover
 evals/
-  fixtures/<demo>/    the fictional demo company: the only business data in the repository
-  <kind>/             cases, graders, judge, report, run, regrade (not part of the package)
+  fixtures/democompany/  the fictional demo company: the only business data in the repository
+  topics/, critic/    cases, graders, judge, run (not part of the package)
 examples/cli/         run the agent once on the demo data
 examples/<host>/      reference integration; excluded from tsc
 docs/                 README pictures + their source pages
@@ -73,7 +78,17 @@ scripts/              check-secrets.mjs, screenshot.mjs
 
 ## Agent-specific rules
 
-<!-- Replace with the rules of this agent: what it must never do, which facts come from where. -->
+- A rule, date or number in an article needs a fact; a fact needs a quote the code found in
+  its page (`facts/checkQuote.ts`). Never relax that check to get more facts.
+- The writer links to facts by id and to site pages by path; addresses are put in by code
+  (`article/links.ts`). Never let the model type an address.
+- Experience of the company comes only from the owner's answer. Without one, no "we did".
+- The date is passed in (`now`), never read inside the core: deadlines are judged against it.
+- Source labels (official / expert / other) come from domains, never from the model.
+- Code checks that find a problem send it back to the writer once; what remains goes to the
+  owner as a note. A new check goes into `checkArticle.ts` / `checkTopics.ts` /
+  `checkTranslation.ts` with a test, not into a prompt alone.
+- The demo blog in `evals/fixtures/democompany/` is the only blog in the repository.
 
 ## Tests and evals
 

@@ -26,3 +26,6 @@ evals/results/
 *.pem
 *.key
 .npmrc
+
+# Output of npm run try: topics and articles of the demo company
+examples/cli/out/

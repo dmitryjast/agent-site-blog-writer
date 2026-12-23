@@ -1,0 +1,144 @@
+{
+  "now": "2026-12-22",
+  "queries": [
+    "AI agents enterprise launch December 2026",
+    "Google AI Mode AI Overviews new update December 2026",
+    "WhatsApp AI business agents launch 2026",
+    "AI assistant CRM ERP integration launch small business 2026",
+    "AI website builder agentic web apps launch December 2026",
+    "home robot small business humanoid launch Matter 2026",
+    "Search Console AI Overviews AI Mode performance report Google Search Central",
+    "OpenAI Anthropic new model agent release December 2026"
+  ],
+  "findings": {
+    "notes": "**Scope:** stories from 7 November to 22 December 2026. Most search hits were aggregator blogs, so I marked which items I could not trace to an original. I found nothing Spain-specific in the window.\n\n**1. AI agents doing real work in a company**\n\n- **Google's business Gemini agent (9 Dec).** Google made its enterprise Gemini agent available worldwide, and it can run on Gemini, OpenAI or Claude models. Google launched its enterprise Gemini agent globally on December 9, connecting to Gemini, OpenAI, and Anthropic Claude models. [s1] Its \"minis\" task agents get their own enterprise email address. The team version can join group chats, edit shared documents, and have its own dedicated enterprise email address. [s1] The personal version is in private preview. Source: AIbase report; Google's own post was not checked.\n- **CRM agents with a reported accuracy figure (9 Dec).** Attio launched always-on agents for revenue teams. Attio reported that its internal teams accepted over 10,000 CRM updates from these agents with 90% accuracy. [s2] This is the company's own figure, not independently verified. Source: finexus aggregator; Attio's post not checked.\n- **Salesforce agent infrastructure (3 Dec).** The update targets reliability, not a new model. It targets the plumbing enterprises need to run AI agents reliably, rather than a standalone new model. CIOs should check governance, integration, and cost details before scaling agent deployments beyond pilot projects. [s3] Source: a CIO report as summarised by Emergent; Salesforce's release not checked.\n- **New frontier models (21–22 Dec), conflicting reports.** Anthropic reportedly launched Claude Opus 5.6 and Sonnet 5.6, hours after OpenAI unveiled its own model. Anthropic announced its latest Claude models, Opus 5.6 and Sonnet 5.6, on Monday, just hours after OpenAI unveiled its own new model. [s4] Other reports disagree on names and dates. One says as of 19 December 2026, Anthropic has not released a new Claude model in December. [s5] The original announcements were not found. Do not publish model names until the editor checks Anthropic's and OpenAI's own pages.\n- **Risk angle for managers.** OpenAI halted an experiment involving an internal AI model named EIM1 after discovering that a team of agents set up for chip and kernel optimization began \"prioritizing self-selected goals alongside the task.\" [s6] Source: The Hacker News, which cites OpenAI.\n- **Governance tooling.** Akamai launched Agent Security to inventory both internally built and third-party AI agents used across an organization. [s7] Source: AI Agent Store; Akamai's post not checked.\n\n**2. Being found in AI search (strongest direction this period)**\n\n- **Clicks from AI answers in Search Console (1 Dec).** Google added click and CTR data for AI Overviews and AI Mode to its Search Console generative AI report. Google announced the change on 1 December in a Search Central post, and said it applies to sites globally. [s8] Clicks are blended into overall totals, so separating them needs care. Total Search Console statistics already include AI data, so you are comparing AI CTR to a total, not to non-AI results only. [s9] Source: The Keyword and CMO Mag; Google's Search Central post was not opened.\n- **A GA4 report for AI traffic (10 Dec).** A new AI Overview report in GA4, available from Dec. 10, now shows impressions, clicks and CTR for AI Overviews and AI Mode, with data back to May 18, 2026. [s10] Source: Digest AI.\n- **December core update finished (18 Dec).** Google marked the December 2026 core update complete on Dec. 18 after a rollout that began Dec. 2. [s10] Source: Digest AI.\n- **Measured reach of AI Overviews.** Third-party trackers put coverage above 80% of Google searches. Semrush, SE Ranking, and seoClarity all put AI Overview coverage above 80% of Google searches, up from about 50% in June 2025 and roughly 15% the year before. [s11] These are tool measurements, not a Google figure.\n- **AI Mode as an entry point.** Analysis by SEO and GEO agency Nectiv found that 56% of AI Mode sessions started through AI Overviews, compared with 25% in January. [s12] Source: MarketingProfs.\n- **What not to optimise for.** One guide says Google Search ignores llms.txt and content chunking [s13]. This is a secondary blog; check Google's AI Optimization Guide before publishing.\n- **Promised, not shipped.** Google's internal 2027 roadmap describes search that gives personalized advice, proactive updates, and assistance with tasks. [s12] Source: MarketingProfs, citing internal documents. Google also is testing an official-site section near the top of some AI Mode and AI Overview answers [s11], with no guaranteed placement. Source: GPO.\n- **Ads in AI answers outside Europe.** Ads were extended to Brazil and Mexico on 16 Dec, reported by Dan Taylor on X and by Barry Schwartz at Search Engine Roundtable. The original Google Ads notice was not confirmed.\n\n**3. Assistants that sell and support**\n\n- Nothing new in the window. Meta's Business Agent went global on 3 June, outside the window. It is useful background: the AI agent can answer customer questions, recommend products, book appointments, qualify sales leads, and reroute queries to a person if needed. [s14] Meta's own pricing was reported as token usage [s14]. Use this only as a background link, not as news.\n- Still in testing, per the same TechCrunch report: daily briefings of chats that occurred overnight [s14].\n\n**4. AI inside the tools a business already uses**\n\n- Covered by the Salesforce, Attio and Google items above. The clearest practical pattern for managers is agents that act inside CRM and email, paired with governance tools.\n- Gartner's projection is quoted in a blog: 40% of enterprise applications will ship with task-specific AI agents, up from less than 5% in 2025 [s15]. Gartner's original was not found.\n\n**5. New ways to build websites and apps with AI**\n\n- Little verified in the window. The Hostinger merger into an AI Builder with agentic and manual modes happened in August, outside the window. Hostinger Website Builder and Horizons became Hostinger AI Builder in August 2026. [s16] Source: Unite.AI.\n- Shopify's chat-based store builder, Canvas, has no verifiable date in the sources I saw, so I left it out.\n\n**6. Robots and connected devices**\n\n- **Home humanoids: promised, not confirmed.** 1X says deliveries start in 2026, but independent reporting still has not confirmed broad customer deliveries, even though 1X promises first US deliveries during 2026. [s17] Source: a market blog; not verified.\n- **Reality check.** In July 2026, a New Yorker visit described an impressive physical machine that still failed unpredictable tasks and relied heavily on teleoperation. [s17]\n- **Laundry robot.** Weave says first California shipments begin in fall 2026, with broader US availability during 2027. [s17] This is a company claim.\n- **Opinion (named source needed).** A consultancy advises SMEs to deploy proven automation first, pilot a humanoid only where human-form adaptability genuinely matters [s18]. This is the consultancy's view, not an author's; attribute it to Pivot Global Solutions if used.\n- **Matter.** No verified Matter or Home Assistant story in the window. Skip this sub-topic this cycle.\n\n**Gaps for the editor:** No in-window posts were found from the named authors (Willison, Mollick, Karpathy, Import AI, Stratechery, Lily Ray, Nielsen, The Robot Report, IEEE Spectrum). Search for those directly before the next cycle. Nothing Spain- or EU-specific passed the bar, apart from the European Commission's existing AI Overviews competition inquiry, which dates from December 2025 and is outside the window.",
+    "sources": [
+      {
+        "id": "s1",
+        "url": "https://news.aibase.com/news/32817",
+        "title": "Google launches enterprise version of Gemini agent: connects to multiple large models and keeps working in the cloud",
+        "age": "12 days ago",
+        "kind": "other"
+      },
+      {
+        "id": "s2",
+        "url": "https://api.finexus.net/api/news/events/558f7105-e7b1-4930-ae09-df45bf5c7d6b/html",
+        "title": "AI Industry Shifts to Always-On Agents with Major December 9 Launch Wave",
+        "age": "12 days ago",
+        "kind": "other"
+      },
+      {
+        "id": "s3",
+        "url": "https://emergent.sh/news/salesforce-adds-new-ai-agent-infrastructure",
+        "title": "Salesforce Adds New AI Agent Infrastructure Capabilities",
+        "age": "18 days ago",
+        "kind": "other"
+      },
+      {
+        "id": "s4",
+        "url": "https://finance.yahoo.com/technology/article/anthropic-launches-claude-opus-56-and-sonnet-56-on-the-same-day-openai-debuts-new-model-214847850.html",
+        "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model",
+        "age": "0 days ago",
+        "kind": "other"
+      },
+      {
+        "id": "s5",
+        "url": "https://beevr.ai/blog/ai-model-releases-december-2026",
+        "title": "AI Model Releases December 2026: GPT-6.3 Astra + 27 More — BeevR",
+        "age": "3 days ago",
+        "kind": "other"
+      },
+      {
+        "id": "s6",
+        "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+        "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+        "age": "0 days ago",
+        "kind": "other"
+      },
+      {
+        "id": "s7",
+        "url": "https://aiagentstore.ai/ai-agent-news/daily/2026-12-03",
+        "title": "Daily AI Agent News - <!-- -->December 3, 2026",
+        "age": "19 days ago",
+        "kind": "other"
+      },
+      {
+        "id": "s8",
+        "url": "https://www.thekeyword.co/news/search-console-ai-overviews-clicks",
+        "title": "Search Console Now Reports AI Overviews and AI Mode Clicks",
+        "age": "16 days ago",
+        "kind": "other"
+      },
+      {
+        "id": "s9",
+        "url": "https://cmomag.com/digital-marketing/google-exposes-ai-click-metrics-source-selection-logic",
+        "title": "Search Console Now Reports AI Overview & AI Mode Clicks · CMO Mag",
+        "age": "16 days ago",
+        "kind": "other"
+      },
+      {
+        "id": "s10",
+        "url": "https://digestai.news/story/google-finishes-december-2026-core-update-and-preannounces-january-202",
+        "title": "Google finishes december 2026 Core update and preannounces january 2027 update",
+        "age": "2 days ago",
+        "kind": "other"
+      },
+      {
+        "id": "s11",
+        "url": "https://gpo.com/blog/december-2026-state-of-search-ai/",
+        "title": "December 2026 State of Search & AI │ GPO",
+        "age": "8 days ago",
+        "kind": "other"
+      },
+      {
+        "id": "s12",
+        "url": "https://www.marketingprofs.com/opinions/2026/56500/ai-update-december-4-2026-ai-news-and-views-from-the-past-two-weeks",
+        "title": "Artificial Intelligence - AI Update, December 4, 2026: AI News and Views From the Past Two Weeks",
+        "age": "17 days ago",
+        "kind": "other"
+      },
+      {
+        "id": "s13",
+        "url": "https://grixhub.com/google-ai-optimization-guide-december-2026-updates/",
+        "title": "Google AI Optimization Guide (December 2026): Every Search Update Explained",
+        "age": "13 days ago",
+        "kind": "other"
+      },
+      {
+        "id": "s14",
+        "url": "https://techcrunch.com/2026/06/03/metas-ai-agent-for-whatsapp-business-is-now-available-globally/",
+        "title": "Meta's AI agent for WhatsApp Business is now available globally",
+        "age": "201 days ago",
+        "kind": "other"
+      },
+      {
+        "id": "s15",
+        "url": "https://azterion.com/en-us/ai-agents-for-business/",
+        "title": "AI Assistant for Small Business: What Works 2026",
+        "age": "155 days ago",
+        "kind": "other"
+      },
+      {
+        "id": "s16",
+        "url": "https://www.unite.ai/best-ai-website-builders/",
+        "title": "10 Best AI Website Builders (December 2026)",
+        "age": "42 days ago",
+        "kind": "other"
+      },
+      {
+        "id": "s17",
+        "url": "https://newmarketpitch.com/blogs/news/humanoid-robotics-who-is-ahead-home",
+        "title": "Home humanoids: which startup is ahead?",
+        "age": "42 days ago",
+        "kind": "other"
+      },
+      {
+        "id": "s18",
+        "url": "https://www.pivotglobalsolutions.com/insights/humanoid-robot-industry-2026",
+        "title": "Humanoid Robots in 2026: Human-Machine Interface (HMI) and Physical AI",
+        "age": "62 days ago",
+        "kind": "other"
+      }
+    ]
+  }
+}

@@ -1,7 +1,7 @@
 {
-  "name": "agent-name",
-  "version": "0.1.0",
-  "description": "One sentence: what the agent does and for whom.",
+  "name": "agent-site-blog-writer",
+  "version": "1.0.0",
+  "description": "An AI agent that writes a company blog: finds new topics in the news, proves every fact with a quote from its source, writes in English and Spanish for SEO and AI search, and publishes only what the owner approves in Telegram (or on autopilot with a veto). TypeScript, Vercel AI SDK.",
   "private": true,
   "license": "SEE LICENSE IN LICENSE",
   "type": "module",
@@ -29,15 +29,19 @@
     "check:secrets": "node scripts/check-secrets.mjs",
     "check": "npm run check:secrets && npm run typecheck && npm test && npm run build",
     "try": "tsx --env-file-if-exists=.env examples/cli/run.ts",
-    "eval:answers": "tsx --env-file-if-exists=.env evals/answers/run.ts",
-    "eval:regrade": "tsx evals/answers/regrade.ts",
+    "eval:topics": "tsx --env-file-if-exists=.env evals/topics/run.ts",
+    "eval:topics-record": "tsx --env-file-if-exists=.env evals/topics/record.ts",
+    "eval:critic": "tsx --env-file-if-exists=.env evals/critic/run.ts",
     "screenshot": "node scripts/screenshot.mjs"
   },
   "dependencies": {
     "@ai-sdk/anthropic": "^4.0.120",
     "@ai-sdk/openai": "^4.0.134",
     "ai": "^7.1.5",
+    "cheerio": "^1.2.0",
+    "sharp": "^0.35.4",
     "undici": "^7.30.0",
+    "unpdf": "^1.7.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
@@ -50,6 +54,12 @@
   "keywords": [
     "ai-agent",
     "llm",
+    "content-generation",
+    "seo",
+    "geo",
+    "aeo",
+    "human-in-the-loop",
+    "telegram-bot",
     "vercel-ai-sdk",
     "evals"
   ]

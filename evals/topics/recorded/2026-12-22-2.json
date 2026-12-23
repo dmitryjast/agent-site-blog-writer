@@ -1,0 +1,193 @@
+{
+  "now": "2026-12-22",
+  "queries": [
+    "OpenAI Anthropic enterprise AI agents launch December 2026",
+    "Google AI Mode AI Overviews citations websites Search Engine Roundtable December 2026",
+    "WhatsApp Business AI assistant sales customer support launch 2026",
+    "Shopify Cloudflare AI agents store checkout website builder news December 2026",
+    "AI agents launch businesses December 2026",
+    "Google AI Mode AI Overviews citations websites 2026",
+    "WhatsApp AI sales assistant small business launch 2026",
+    "AI website builder agentic commerce Shopify Cloudflare 2026"
+  ],
+  "findings": {
+    "notes": "I'll use the four searches on four directions, running them together since none depends on another.**Story notes: 22 Dec 2026 (window: last 45 days, from about 7 Nov)**\n\n**1. AI agents doing real work**\n\n- **Anthropic's Opus 5.6 and Sonnet 5.6 (21 Dec).** Anthropic's own benchmark puts Opus 5.6 at 59 against 45 for Opus 5.5 at Medium effort, and Sonnet 5.6 at 49 against 28 for Sonnet 5.5. At Medium effort, Opus 5.6 scores 59 to Opus 5.5's 45, and Sonnet 5.6 scores 49 to Sonnet 5.5's 28, both at a lower cost per task. [s1] Both models are rolling out for use in our proactive agent, Claude Duet. [s1] The same announcement introduces Claude 3D Builds, a new type of artifact where Claude can easily create and refine 3D models from user instructions. [s1] Readers can use the models on Amazon Bedrock, Google Cloud and Microsoft Foundry as well as the Claude API, per the Claude Platform release notes [s2]. The benchmark numbers are Anthropic's own; the article should say so.\n\n- **Anthropic Managed Agents (9 Dec and 12 Nov).** Async tools in beta let the agent keep working and respond to your messages while its tool calls run. [s2] Self-hosted Managed Agents, launched 12 Nov, run on the customer's own infrastructure, but to request access, contact your Anthropic account team. [s2] So the self-hosted version works today only for approved customers. Good angle: what works now versus what needs a request.\n\n- **OpenAI's enterprise usage data (15 Dec).** This is OpenAI's own data, so it is a company claim, not an independent study. OpenAI says agentic products, including ChatGPT Work, Codex, and Dots, accounted for 76% of enterprise output tokens, up from 38% six months earlier. [s3] The same page says in 2025, agents came to software engineering, and in 2026, they became mainstream. [s3] Use it as context, with attribution to OpenAI.\n\n- **AWS re:Invent 2026 recap (dated around mid-December in search results; exact date not shown).** All three models became available on Amazon Bedrock on December 1. [s4] For firms whose data cannot leave their data centre, AWS AI Factories now offer Claude models from Anthropic and OpenAI models through Amazon Bedrock. [s4] This matters mainly for mid-sized firms with strict data rules.\n\n- **Microsoft 365 Copilot (undated in results).** Copilot can now use Anthropic models as well as OpenAI's, starting in Researcher or when building agents in Microsoft Copilot Studio. [s5] The roadmap page also lists Agent Mode across Word, Excel and PowerPoint, but no date appears in the results, so leave it out of any timeline.\n\n**2. Being found in AI search**\n\n- **Which sites Google cites in AI Overviews (reported 16 Dec).** Lily Ray's data, retold by Barry Schwartz at Search Engine Roundtable, shows that in June, 37% of the URLs cited in Google's AI Overviews for these searches were listicles where the company included its own product (typically ranking it #1). By December, that number was 2%. [s6] Over the same period, vendor product pages and homepages went from 12% to 45%. [s6] Google's Rajan Patel confirmed the quality work: this includes showing far fewer self-promoting vendor listicles in AI responses than a year ago. [s7] Lily Ray's original X post was not in the results: \"original not found\" for the raw data. The practical point for readers is that a company's own product and service pages are cited more often now than self-promotional listicles.\n\n- **Google AI Overviews show citations again (around mid-November).** Brodie Clark spotted that Google has now reversed this change and is enforcing a default state of having three citations [s8] after removing them from desktop the previous month. This is a display change that affects how much traffic a cited link can expect.\n\n- **Search Console now reports AI click data (1 Dec).** We got the Google AI Mode, AI Overview click data in Google Search Console, with query groups, impression share and more. [s9] Owners can now see how much of their traffic comes through AI answers, which is useful for any article on measuring AI search.\n\n- **AI Mode checkout reaches Australia and India (1 Dec).** Google now lets searchers checkout and buy products within Search for users not just in the United States but also in Australia and India. [s9] The results do not say whether checkout is available in Spain or elsewhere in Europe, so do not claim it.\n\n**3. AI assistants that sell and support**\n\n- **Meta Business Agent (announced 3 June; outside the 45-day window, but it is the main WhatsApp development).** Meta says it answers questions specific to your business, makes product recommendations from your catalog, books appointments and qualifies incoming leads, closes sales [s10], and lets the owner step in. Meta's planned items are still ahead: market research, calendar tools, and competitive intelligence are listed as future capabilities. Meta's paid plans were also said to be coming in the coming months [s10]. The results name no Spanish launch; the product page only says it is available to eligible businesses in select markets, with additional markets launching soon. [s11]. Meta's claim of more than a million businesses using it is a company figure.\n\n- **Shopify's AI-referred shoppers (10 Dec, Shopify's own analysis).** Visits to Shopify stores from AI chatbots grew 197% year over year [s12], and Shopify reports that when AI used structured catalogue data, shoppers bought at about twice the rate when the AI used structured Catalog data as when it used scraped data or third-party feeds. [s12] Both are Shopify's figures. For ChatGPT, ChatGPT sends shoppers to the merchant's online store checkout. [s12], while Copilot and Google can complete the purchase inside the AI when direct checkout where available and activated. [s12]\n\n- **Per-partner controls for AI sales channels (1 Dec, Shopify).** Store owners can let a partner read product data but send shoppers to your storefront for checkout, let the partner complete checkout in its own channel, or block both. [s13] This is a decision point for an owner weighing AI channels.\n\n**4. Websites and web apps built with AI**\n\n- **Shopify's no-code agent path (10 Dec).** Shopify says its ChatGPT and Claude plug-ins are no-code tools aimed at non-technical store owners who want to use natural-language prompts. [s14] Developers have a separate route: the Shopify AI Toolkit connects AI coding tools like Claude Code, Codex, and Cursor to Shopify's documentation and APIs [s14]. This is a vendor's guide, but it is the clearest current example of building store tools without code.\n\n**5. AI inside tools the business already uses**\n\n- Only the Microsoft Copilot item above came up, and it is undated. Nothing else in the window was found.\n\n**6. Robots and connected devices**\n\n- Not searched. The four searches went to the other directions. No story to propose from this direction.\n\n**Gaps and notes for the editor**\n\n- None of the listed authors (Simon Willison, Ethan Mollick, Karpathy, Latent Space, Import AI, Gary Marcus and others) appeared in these results. Only Barry Schwartz and Lily Ray, both of Search Engine Roundtable and Search Engine Land, turned up. A targeted search of the author list would be the next step.\n- Terms people may start searching for: \"agentic commerce\", \"Universal Commerce Protocol\" (UCP), \"Business Agent\" (Meta), and \"AI Mode checkout\".\n- Shopify's \"Fall '26\" developer and merchant editions and Shop Pay inside personal AI agents are real, but published about late October, so outside the 45-day window.\n\n**Scope and limits:** I ran four searches, so this round covers agents, AI search, sales assistants and AI inside business tools. Robots had nothing usable in the 45-day window. Most results are secondary blogs, so I flag where the original was not found. I did not search the listed authors, regulators or Spanish sources, so Spain-specific availability and prices are unverified.\n\n**1. AI agents doing real work**\n\n- **Google's Gemini agent for businesses (Dec 9).** Google expanded its Gemini agent for businesses worldwide, inside Gmail, Sheets and other Workspace apps, with Claude models as an admin option. On December 9, Google brought its Gemini agent to businesses worldwide, inside Gmail, Sheets and other Workspace tools, with Claude models as an admin option [s15]. For readers, this means agents can act inside the mail and spreadsheets they already use. Pricing and EU availability are not in the results. Original not found: Google's own announcement was not retrieved.\n\n- **AWS re:Invent agent identity and controls (Nov 30–Dec 4).** AWS IAM for agents gives each agent its own identity [s15], and AWS also launched Greenlight in preview. This matters for a company that wants agents with their own permissions. Original not found: this comes from a news roundup, not AWS.\n\n- **Amazon Ergo open-weight model (Dec 1).** Amazon introduced Ergo, a 1.1-trillion-parameter model built for software development and long-running agent tasks. Because its weights are open, companies can download it and run it privately or use it through Amazon Bedrock. [s16] It is mainly a developer story. Original not found.\n\n- **Terzo's Nirvanai (Dec 8).** This agent platform monitors contracts, invoices and ERP data to flag duplicate payments and pricing gaps, and can prepare negotiation briefs. Terzo announced Nirvanai, an agentic platform that continuously monitors contracts, invoices and ERP data to flag duplicate payments, pricing gaps and renegotiation opportunities [s17]. It is a vendor launch with no outside numbers. Original not found.\n\n- **Claude and QuickBooks (Dec 8).** Anthropic and Intuit connected QuickBooks to Claude, which can read and update the books. This is a real tool-use case, but it sits close to accounting, so treat it as a tool-use example rather than an accounting-rules story.\n\n**2. Being found in AI search**\n\n- **Google's own rule (guide updated Dec 2).** Google's guide says a page must be indexed and eligible to show with a snippet, and must be included in Search generative AI features in Search Console. Google's guide to its generative AI features, last updated December 2, 2026, says a page \"must be indexed and eligible to be shown in Google Search with a snippet\" [s18]. This is the most useful practical fact for the editor: the eligibility checklist is Google's, not an SEO guess.\n\n- **Which sites AI Overviews cite (Ahrefs, November 2026).** Ahrefs is the original for this ranking. The leader is www.youtube.com, capturing 24.5% of citations [s19], followed by Reddit at 18.1% and Facebook at 12.4%. The data covers US queries only. Surfer's October data shows the same pattern: YouTube, Reddit and Facebook account for 63.9% of citations among the top 50 domains in AI Overviews in October 2026 [s20], based on Surfer's own prompt set. For a small firm, the implication is that video and forum content may matter more than the website alone.\n\n- **Shrinking citation lists (SE Ranking).** An AI Overview cited 15.22 sources on average in February 2026, and the count peaked at 16.31 in April, then fell to 7.84 in July and 7.66 in October 2026. [s21] Per SE Ranking, in October 2026, AI Mode cited 9.43 sources per answer on average, compared with 7.66 for AI Overviews. [s21] Fewer slots per answer means fewer chances to be cited. Original is SE Ranking's dataset.\n\n- **Possibly surprising working paper (Nov 27).** A working paper found that more than 99.5% of sites, including those blocking AI crawlers, were still cited in AI Overviews a week in [s20]. This is a claim worth checking. Original not found, so do not publish it without the paper.\n\n**3. Assistants that sell and support**\n\n- **OpenAI Business Agents (Nov 19 and Dec 7).** OpenAI expanded Business Agents on November 19. OpenAI says Business Agents are available to eligible ecommerce and online-service businesses both inside and outside the United States [s22]. On December 7, OpenAI added a way for businesses to share a direct link to their Business Agent [s22]. Businesses first claim and verify a listing in Business Hub, then build, test and launch an agent. This is directly relevant to a shop or service firm in Spain, but the Spain-specific rollout is not confirmed. Original not found: OpenAI's post was not retrieved.\n\n- **Meta's Muse agent in the EU (Dec 7).** Meta has launched its Muse personal AI agent for adults in the European Union, available on iOS, Android, muse.ai, and WhatsApp. [s23] This is a consumer assistant, not a business sales tool, so use it as a European context point only. Original not found.\n\n- **Not new:** Meta's Business Agent for WhatsApp launched on June 3, outside the 45-day window. Meta says it can answer customer questions, recommend products, book appointments, qualify sales leads, and reroute queries to a person if needed [s24]. Use it as background for the WhatsApp story, not as a new one.\n\n- **Shopify AI-referred orders (Q3 2026 earnings).** A seller comparison site reports that Shopify's Q3 2026 earnings call reported AI-referred orders growing 3.3x, versus 2.6x for traffic, with AI shoppers converting 64% more often. [s25] Treat these as Shopify's own claims. Original not found: I did not retrieve the earnings call, and the date is not stated.\n\n**4. AI inside the tools a business already uses**\n\n- **Shopify's Sidekick agent.** Sidekick plans background tasks, builds Flow automations and analyzes data, presenting changes for approval. [s25] The approval step matters for owners who worry about agents making changes unsupervised. The article is a comparison site, and the date is not given.\n\n- **Sales agents inside CRM (Dec 9).** TerraSky and Cuon announced a product that builds custom enterprise sales agents (AI Agent for SFA) that structure disparate field data into AI-ready formats [s17]. This is a vendor launch with no numbers. Original not found.\n\n**5. Robots and connected devices**\n\n- Nothing usable in the window. The only device found is Meta's consumer item: Meta has launched the Muse Charm, a portable AI agent device priced at $299, featuring product-scanning capabilities. [s23] It is a consumer gadget reported by an aggregator (Dec 5), so I would not write it up for small businesses. Original not found.\n\n**Not searched this round:** the listed authors, regulators and Spanish sources, plus HubSpot, Salesforce, Matter and Home Assistant. Next round, prioritise the authors and the EU/BOE side for original sources.",
+    "sources": [
+      {
+        "id": "s1",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 \\ Anthropic",
+        "age": "1 days ago",
+        "kind": "official"
+      },
+      {
+        "id": "s2",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview",
+        "title": "Claude Platform release notes - Claude Platform Docs",
+        "age": "12 days ago",
+        "kind": "official"
+      },
+      {
+        "id": "s3",
+        "url": "https://openai.com/signals/enterprise-data/?amp=&amp=",
+        "title": "Enterprise Signals",
+        "age": null,
+        "kind": "official"
+      },
+      {
+        "id": "s4",
+        "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+        "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+        "age": "5 days ago",
+        "kind": "official"
+      },
+      {
+        "id": "s5",
+        "url": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=566698",
+        "title": "Microsoft Copilot Roadmap",
+        "age": "7 days ago",
+        "kind": "official"
+      },
+      {
+        "id": "s6",
+        "url": "https://www.seroundtable.com/google-confirms-improving-quality-of-ai-overviews-42776.html",
+        "title": "Google Confirms Improving Quality Of AI Overviews",
+        "age": "6 days ago",
+        "kind": "expert"
+      },
+      {
+        "id": "s7",
+        "url": "https://www.seroundtable.com/recap-12-16-2026-42779.html",
+        "title": "Daily Search Forum Recap: December 16, 2026",
+        "age": "5 days ago",
+        "kind": "expert"
+      },
+      {
+        "id": "s8",
+        "url": "https://www.seroundtable.com/google-ai-overviews-with-unfaded-citations-42563.html",
+        "title": "Google AI Overviews With Unfaded Citation Cards",
+        "age": "34 days ago",
+        "kind": "expert"
+      },
+      {
+        "id": "s9",
+        "url": "https://www.seroundtable.com/recap-12-01-2026-42653.html",
+        "title": "Daily Search Forum Recap: December 1, 2026",
+        "age": "20 days ago",
+        "kind": "expert"
+      },
+      {
+        "id": "s10",
+        "url": "https://whatsappbusiness.com/blog/introducing-meta-business-agent-ai/",
+        "title": "Conversations 2026: Introducing Meta Business Agent on WhatsApp",
+        "age": "102 days ago",
+        "kind": "official"
+      },
+      {
+        "id": "s11",
+        "url": "https://whatsappbusiness.com/products/business-app-ai-agent/",
+        "title": "Meta Business Agent on WhatsApp",
+        "age": "77 days ago",
+        "kind": "official"
+      },
+      {
+        "id": "s12",
+        "url": "https://www.shopify.com/blog/agentic-shopping",
+        "title": "Agentic Shopping: How It Works and How to Prepare (2027) - Shopify",
+        "age": "12 days ago",
+        "kind": "official"
+      },
+      {
+        "id": "s13",
+        "url": "https://www.shopify.com/blog/agentic-ai-security",
+        "title": "Agentic AI Security: How To Mitigate the Risks of AI Agents (2026) - Shopify",
+        "age": "21 days ago",
+        "kind": "official"
+      },
+      {
+        "id": "s14",
+        "url": "https://www.shopify.com/in/blog/how-to-build-an-ai-agent",
+        "title": "How to Build an AI Agent: Two Ways in Shopify (2026) - Shopify India",
+        "age": "12 days ago",
+        "kind": "official"
+      },
+      {
+        "id": "s15",
+        "url": "https://arrow-ai.us/blog/ai-news-december-2026/",
+        "title": "AI News Today, December 15, 2026: Latest AI Announcements",
+        "age": "7 days ago",
+        "kind": "other"
+      },
+      {
+        "id": "s16",
+        "url": "https://blog.intimetec.com/latest-ai-breakthroughs",
+        "title": "Latest AI Breakthroughs (December 2026): What’s New for Business",
+        "age": "14 days ago",
+        "kind": "other"
+      },
+      {
+        "id": "s17",
+        "url": "https://aiagentstore.ai/ai-agent-news/this-week",
+        "title": "AI Agent News This Week — Updated December 15, 2026",
+        "age": "29 days ago",
+        "kind": "other"
+      },
+      {
+        "id": "s18",
+        "url": "https://www.frac.tl/ai-overview-optimization/",
+        "title": "AI Overview Optimization: 9 Citation Patterns for 2027",
+        "age": "16 days ago",
+        "kind": "other"
+      },
+      {
+        "id": "s19",
+        "url": "https://ahrefs.com/blog/most-cited-domains-ai-overviews/",
+        "title": "The 50 Most-Cited Websites in Google AI Overviews (November 2026)",
+        "age": "12 days ago",
+        "kind": "other"
+      },
+      {
+        "id": "s20",
+        "url": "https://getairefs.com/blog/google-ai-overviews-statistics/",
+        "title": "Google AI Overviews Statistics November 2026: Reach, Citations, CTR Impact & Ads",
+        "age": "15 days ago",
+        "kind": "other"
+      },
+      {
+        "id": "s21",
+        "url": "https://seranking.com/blog/ai-overviews/",
+        "title": "Google's AI Overviews: Updates and changes from SGE to 2026",
+        "age": "36 days ago",
+        "kind": "other"
+      },
+      {
+        "id": "s22",
+        "url": "https://aiagentstore.ai/ai-agent-news/topic/startups/2026-12-15/detailed",
+        "title": "Startups Agentic AI News - Week Ending 2026-12-15 (Detailed)",
+        "age": "7 days ago",
+        "kind": "other"
+      },
+      {
+        "id": "s23",
+        "url": "https://aiagentsdirectory.com/news",
+        "title": "AI Agents News",
+        "age": null,
+        "kind": "other"
+      },
+      {
+        "id": "s24",
+        "url": "https://techcrunch.com/2026/06/03/metas-ai-agent-for-whatsapp-business-is-now-available-globally/",
+        "title": "Meta's AI agent for WhatsApp Business is now available globally",
+        "age": "201 days ago",
+        "kind": "other"
+      },
+      {
+        "id": "s25",
+        "url": "https://ecomm.design/best-agentic-ai-platforms-for-ecommerce/",
+        "title": "Best Agentic AI Platforms for Ecommerce in 2027: Our Top 9",
+        "age": "29 days ago",
+        "kind": "other"
+      }
+    ]
+  }
+}
